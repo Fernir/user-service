@@ -1,0 +1,73 @@
+# Зависимости
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Сборка и дистрибутивы
+dist/
+build/
+*.tsbuildinfo
+
+# Базы данных
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+
+# Файлы окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Тестовые покрытия
+coverage/
+.nyc_output/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# TypeScript кэш
+.cache
+tsconfig.tsbuildinfo
+
+# Nodemon
+nodemon.json
+
+# Jest
+jest-stare/
+junit.xml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
